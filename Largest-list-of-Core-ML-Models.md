@@ -1,5 +1,5 @@
 
-<img src="images/coreml.png" width="150" height="150"/>
+<img src="https://github.com/likedan/Awesome-CoreML-Models/blob/master/images/coreml.png" width="150" height="150"/>
 
 # Awesome Core ML Models
 
